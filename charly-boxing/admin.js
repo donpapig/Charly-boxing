@@ -28,6 +28,11 @@
       return;
     }
     const data = await res.json();
+    if (!res.ok) {
+      byId('crm-storage').textContent = data.error || 'CRM unavailable';
+      tbody.innerHTML = `<tr><td colspan="6" style="text-align:center;padding:2rem;color:#f87171;">${esc(data.error || 'Unable to load CRM')}</td></tr>`;
+      return;
+    }
     const leads = data.leads || [];
     byId('crm-storage').textContent =
       data.storageMode === 'supabase'
@@ -80,6 +85,8 @@
       byId('crm-password').value = '';
       await checkAuth();
     } else {
+      const data = await res.json().catch(() => ({}));
+      byId('crm-error').textContent = data.error || 'Mot de passe incorrect.';
       byId('crm-error').hidden = false;
     }
   });
