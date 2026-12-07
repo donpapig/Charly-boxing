@@ -150,7 +150,7 @@ module.exports = async (req, res) => {
   if (req.method === 'PATCH' && path.startsWith('/api/leads/')) {
     if (!isAdmin(req)) return send(401, { error: 'Unauthorized' });
     if (!supabaseAdminConfigured()) return send(503, { error: 'CRM updates require SUPABASE_SERVICE_ROLE_KEY in Vercel.' });
-    const id = decodeURIComponent(path.slice('/api/leads/'.length).replace(/\\/+$/, ''));
+    const id = decodeURIComponent(path.slice('/api/leads/'.length).split('/').filter(Boolean).join('/'));
     const status = String(req.body?.status || '').trim();
     if (!['new', 'contacted', 'booked', 'archived'].includes(status)) {
       return send(400, { error: 'Invalid status' });
