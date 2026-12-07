@@ -1,0 +1,12 @@
+{
+  "name": "charly-boxing-marrakech",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "python3 dev-server.py 3000",
+    "start": "python3 dev-server.py 3000"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

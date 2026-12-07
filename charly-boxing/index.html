@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070709">
+  <title>Charly Boxing — Coach Privé Boxe &amp; Fitness à Marrakech</title>
+  <meta name="description" content="Charly Mathieu — Coach professionnel de Boxe & Fitness à Marrakech. Coaching privé adultes et académie enfants, en villa ou à la salle. Réservation directe sur WhatsApp.">
+  <link rel="canonical" href="https://charlyboxing.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Charly Boxing — Coaching Privé à Marrakech">
+  <meta property="og:description" content="Coach professionnel de Boxe & Fitness à Marrakech. Coaching privé adultes et enfants, en villa ou à la salle.">
+  <meta property="og:image" content="https://charlyboxing.com/assets/charly-hero-fighter.jpg">
+  <meta property="og:url" content="https://charlyboxing.com/">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/charly-logo-badge.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="assets/charly-logo-badge.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SportsActivityLocation",
+        "name": "Charly Boxing Marrakech",
+        "image": "https://charlyboxing.com/assets/charly-hero-fighter.jpg",
+        "url": "https://charlyboxing.com/",
+        "telephone": "+212622733376",
+        "priceRange": "350-4000 MAD",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Marrakech",
+          "addressCountry": "MA"
+        },
+        "areaServed": "Marrakech",
+        "founder": { "@type": "Person", "name": "Charly Mathieu" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Faut-il déjà savoir boxer ou avoir son propre matériel ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pas du tout. Tous les niveaux sont bienvenus, du grand débutant au compétiteur. Pour les séances en villa ou à domicile, Charly apporte gants, bandes, pattes d'ours et matériel de préparation physique."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Où se déroulent les séances à Marrakech ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En salle de boxe équipée à Marrakech ou directement dans votre villa privée, résidence ou hôtel (Palmeraie, Guéliz, Hivernage, Amelkis, Route de l'Ourika)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "À partir de quel âge les enfants peuvent-ils rejoindre l'académie ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "L'académie accueille les jeunes de 6 à 17 ans par groupes d'âge, avec une boxe éducative sans coups appuyés axée sur la discipline, l'agilité et la confiance en soi."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Comment se déroule la première séance ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nous commençons par un bilan rapide de vos objectifs et de votre condition physique, puis place à la pratique technique et métabolique adaptée à votre rythme."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="intro-locked">
+  <canvas id="embers-canvas" aria-hidden="true"></canvas>
+  <div class="page-atmosphere" aria-hidden="true"></div>
+
+  <!-- 5-Second 3D Orbiting Intro -->
+  <div id="intro-curtain" class="intro-curtain" aria-label="Introduction">
+    <div class="intro-3d-stage" aria-hidden="true">
+      <div class="intro-3d-core">
+        <img src="assets/charly-logo-badge.jpg" alt="">
+      </div>
+      <div class="intro-orbit-card"><img src="assets/charly-gym-bag.jpg" alt=""></div>
+      <div class="intro-orbit-card"><img src="assets/ring-sparring.jpg" alt=""></div>
+      <div class="intro-orbit-card"><img src="assets/ring-morocco.jpg" alt=""></div>
+    </div>
+    <div class="intro-copy">
+      <p class="intro-kicker" data-i18n="introKicker">MARRAKECH · ROUND 01</p>
+      <h2 class="intro-wordmark">CHARLY <em>BOXING</em></h2>
+      <div class="intro-rule"><span></span></div>
+      <button type="button" id="enter-btn" class="intro-enter" data-i18n="introBtn">Entrer</button>
+    </div>
+  </div>
+
+  <!-- Masthead -->
+  <header class="mast">
+    <div class="frame mast-row">
+      <a href="index.html" class="wordmark">
+        <img src="assets/charly-logo-badge.jpg" alt="Charly Boxing" class="wordmark-badge">
+        <div>
+          <strong>CHARLY BOXING</strong>
+          <small>MARRAKECH</small>
+        </div>
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="Navigation">
+        <a href="index.html" class="is-current" data-i18n="navHome">Accueil</a>
+        <a href="adultes.html" data-i18n="navAdults">Adultes</a>
+        <a href="enfants.html" data-i18n="navKids">Enfants</a>
+        <a href="booking.html" data-i18n="navBooking">Tarifs &amp; Réserver</a>
+        <a href="#faq" data-i18n="navFaq">Q&amp;A</a>
+        <div class="nav-mobile-extra">
+          <a href="booking.html" class="btn-solid btn-full" data-i18n="navReserve">Book Now</a>
+          <a href="https://wa.me/212622733376" target="_blank" rel="noopener noreferrer" class="nav-mobile-wa">WhatsApp · +212 622-733376</a>
+        </div>
+      </nav>
+
+      <div class="mast-right">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-lang="fr">FR</button>
+          <span>/</span>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="booking.html" class="nav-reserve" data-i18n="navReserve">Book Now</a>
+        <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+          <i></i><i></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 3D Hero -->
+    <section class="hero">
+      <div class="frame hero-split">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="heroEyebrow">CHARLY MATHIEU · ATHLÈTE &amp; COACH PROFESSIONNEL</p>
+          <h1 data-i18n="heroTitle">L’art du ring,<br><em>à Marrakech.</em></h1>
+          <p class="hero-sub" data-i18n="heroSub">Coach professionnel de Boxe &amp; Fitness Coach personnel. Renforcement musculaire, prise de masse et perte de poids — en privé, en villa ou à la salle.</p>
+          <div class="hero-actions">
+            <a href="booking.html" class="btn-solid" data-i18n="heroCta2">Book Now — Dès 350 DH</a>
+            <a href="adultes.html" class="btn-line" data-i18n="heroCta1">Découvrir le coaching</a>
+          </div>
+          <div class="hero-pills">
+            <span class="hero-pill" data-i18n="pill1"><strong>01</strong> Villas &amp; Salle</span>
+            <span class="hero-pill" data-i18n="pill2"><strong>02</strong> Adultes &amp; Enfants</span>
+            <span class="hero-pill" data-i18n="pill3"><strong>03</strong> Matériel Inclus</span>
+          </div>
+        </div>
+
+        <div class="hero-3d-stage reveal">
+          <div class="hero-3d-card" data-tilt>
+            <img src="assets/charly-hero-fighter.jpg" alt="Charly Mathieu — Charly Boxing Marrakech" class="photo-color">
+            <div class="hero-3d-frame" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip" aria-label="Points forts">
+      <div class="frame trust-grid">
+        <div class="trust-item">
+          <strong data-i18n="tr1Title">100% Sur-Mesure</strong>
+          <span data-i18n="tr1Sub">Programme adapté à votre niveau et vos objectifs</span>
+        </div>
+        <div class="trust-item">
+          <strong data-i18n="tr2Title">Villa ou Salle</strong>
+          <span data-i18n="tr2Sub">Palmeraie, Guéliz, Hivernage, Amelkis &amp; Ourika</span>
+        </div>
+        <div class="trust-item">
+          <strong data-i18n="tr3Title">Adultes &amp; Jeunes</strong>
+          <span data-i18n="tr3Sub">Coaching privé 1-on-1, duo et académie 6–17 ans</span>
+        </div>
+        <div class="trust-item">
+          <strong data-i18n="tr4Title">Réponse Rapide</strong>
+          <span data-i18n="tr4Sub">Réservation directe WhatsApp · Coaching FR &amp; EN</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coach Bio & Emblem -->
+    <section class="band band-obsidian">
+      <div class="frame">
+        <div class="split-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="coachEyebrow">L’ATHLÈTE &amp; L’EMBLÈME</p>
+            <h2 data-i18n="coachTitle">Qui est <em>Charly Mathieu ?</em></h2>
+          </div>
+          <p class="lead" data-i18n="coachLead">Plus qu’un entraîneur : un athlète complet qui transmet la précision du noble art, la discipline physique et la confiance mentale.</p>
+        </div>
+
+        <div class="coach-crest-grid">
+          <div class="crest-3d-wrap reveal">
+            <div class="crest-3d-disc">
+              <img src="assets/charly-logo-badge.jpg" alt="Logo Charly Boxing Marrakech">
+            </div>
+            <p class="crest-caption">CHARLY BOXING · MARRAKECH</p>
+          </div>
+
+          <div class="coach-bio-stack">
+            <figure class="ed-figure reveal" data-tilt>
+              <img src="assets/charly-villa-hero.jpg" alt="Charly Mathieu — Coach privé en villa à Marrakech" class="photo-color">
+              <figcaption data-i18n="capC1">Charly Mathieu — Coaching privé en villa à Marrakech</figcaption>
+            </figure>
+
+            <p class="coach-bio-copy reveal" data-i18n="coachBio">Charly Mathieu Boxing Coach Marrakech est votre spécialiste du coaching sportif privé et du coaching à domicile à Marrakech, Maroc. Profitez de séances personnalisées de boxe, fitness, remise en forme, renforcement musculaire, perte de poids, préparation physique, cardio, endurance, mobilité, gainage et entraînement fonctionnel — à domicile ou dans des salles partenaires. Programmes sur mesure pour femmes, hommes, enfants, débutants, sportifs confirmés et touristes.</p>
+
+            <div class="coach-points reveal">
+              <div class="coach-point">
+                <strong data-i18n="cp1Title">Technique Pro</strong>
+                <span data-i18n="cp1Desc">Garde, déplacements, esquives et travail aux pattes d’ours.</span>
+              </div>
+              <div class="coach-point">
+                <strong data-i18n="cp2Title">Service Villa</strong>
+                <span data-i18n="cp2Desc">Charly se déplace avec tout le matériel chez vous.</span>
+              </div>
+              <div class="coach-point">
+                <strong data-i18n="cp3Title">Suivi Résultats</strong>
+                <span data-i18n="cp3Desc">Perte de poids, prise de masse et mental d’acier.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <blockquote class="ed-quote reveal">
+          <p data-i18n="q1">« La boxe n’est pas seulement un combat sur le ring. C’est la maîtrise de soi, la rigueur et le dépassement de chaque limite. »</p>
+          <cite>CHARLY MATHIEU</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="band band-dark">
+      <div class="frame">
+        <div class="split-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="discEyebrow">EXPERTISE</p>
+            <h2 data-i18n="discTitle">Quatre piliers <em>d’entraînement</em></h2>
+          </div>
+          <p class="lead" data-i18n="discLead">Des séances 100% personnalisées, adaptées à votre niveau et à vos objectifs.</p>
+        </div>
+
+        <div class="disc-list">
+          <article class="disc-item reveal" data-tilt>
+            <span>01</span>
+            <h3 data-i18n="d1Title">Boxe Professionnelle</h3>
+            <p data-i18n="d1Desc">Technique pure, jeu de jambes, pattes d’ours, défense et sparring encadré.</p>
+            <div class="disc-tags"><small data-i18n="d1Tag1">Pattes d’ours</small><small data-i18n="d1Tag2">Sparring</small></div>
+          </article>
+          <article class="disc-item reveal" data-tilt>
+            <span>02</span>
+            <h3 data-i18n="d2Title">Renforcement Musculaire</h3>
+            <p data-i18n="d2Desc">Puissance fonctionnelle, gainage athlétique et explosivité.</p>
+            <div class="disc-tags"><small data-i18n="d2Tag1">Gainage</small><small data-i18n="d2Tag2">Explosivité</small></div>
+          </article>
+          <article class="disc-item reveal" data-tilt>
+            <span>03</span>
+            <h3 data-i18n="d3Title">Prise de Masse</h3>
+            <p data-i18n="d3Desc">Hypertrophie ciblée, intensité progressive et suivi structuré.</p>
+            <div class="disc-tags"><small data-i18n="d3Tag1">Hypertrophie</small><small data-i18n="d3Tag2">Force</small></div>
+          </article>
+          <article class="disc-item reveal" data-tilt>
+            <span>04</span>
+            <h3 data-i18n="d4Title">Perte de Poids</h3>
+            <p data-i18n="d4Desc">Boxe métabolique haute intensité pour transformer durablement votre silhouette.</p>
+            <div class="disc-tags"><small data-i18n="d4Tag1">Cardio Boxe</small><small data-i18n="d4Tag2">HIIT</small></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="band band-obsidian">
+      <div class="frame">
+        <div class="split-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="procEyebrow">MÉTHODE</p>
+            <h2 data-i18n="procTitle">Comment démarre <em>votre coaching ?</em></h2>
+          </div>
+          <p class="lead" data-i18n="procLead">Un processus simple en trois étapes pour démarrer dès cette semaine à Marrakech.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <div class="step-num">01</div>
+            <h3 data-i18n="st1Title">Diagnostic WhatsApp</h3>
+            <p data-i18n="st1Desc">Partagez votre objectif, votre niveau et votre préférence (villa privée ou salle) en 30 secondes.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-num">02</div>
+            <h3 data-i18n="st2Title">Première Séance Sur-Mesure</h3>
+            <p data-i18n="st2Desc">Charly prépare gants, bandes et exercices adaptés à votre rythme pour un premier round efficace.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-num">03</div>
+            <h3 data-i18n="st3Title">Progression Round après Round</h3>
+            <p data-i18n="st3Desc">Suivi continu, intensité ajustée et résultats visibles sur votre technique, votre énergie et votre physique.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Two Worlds Gateway -->
+    <section class="band band-dark">
+      <div class="frame">
+        <div class="split-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="worldsEyebrow">DEUX UNIVERS</p>
+            <h2 data-i18n="worldsTitle">Choisissez votre <em>parcours</em></h2>
+          </div>
+          <p class="lead" data-i18n="worldsLead">Explorez les séances sur le ring et en villa avec nos clients adultes, ou découvrez l’académie dédiée aux enfants.</p>
+        </div>
+
+        <div class="worlds-grid">
+          <a href="adultes.html" class="world-card reveal" data-tilt>
+            <img src="assets/villa-sparring.jpg" alt="Coaching Adultes" class="photo-color">
+            <div class="world-overlay">
+              <span class="eyebrow" data-i18n="w1Tag">01 · ADULTES &amp; VILLAS</span>
+              <h3 data-i18n="w1Title">Coaching Adultes</h3>
+              <p data-i18n="w1Desc">Boxe, sparring, prise de masse et perte de poids — voir les vidéos et la galerie.</p>
+              <strong class="world-link" data-i18n="w1Cta">Explorer l’univers Adultes →</strong>
+            </div>
+          </a>
+
+          <a href="enfants.html" class="world-card reveal" data-tilt>
+            <img src="assets/kids-class.jpg" alt="Académie Enfants" class="photo-bw">
+            <div class="world-overlay">
+              <span class="eyebrow" data-i18n="w2Tag">02 · JEUNESSE &amp; DISCIPLINE</span>
+              <h3 data-i18n="w2Title">Académie Enfants</h3>
+              <p data-i18n="w2Desc">Confiance en soi, respect, coordination et énergie canalisée dès le plus jeune âge.</p>
+              <strong class="world-link" data-i18n="w2Cta">Découvrir l’Académie Enfants →</strong>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teaser Video (Restored & Switchable) -->
+    <section id="video-showcase" class="band band-obsidian">
+      <div class="frame teaser-grid">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="vidEyebrow">EN MOUVEMENT</p>
+          <h2 class="booking-h2" data-i18n="vidTitle">L’intensité <em>en direct</em></h2>
+          <p class="lead" data-i18n="vidDesc">Un aperçu réel d’une séance à Marrakech. Découvrez l’énergie, le rythme et la précision du coaching.</p>
+          <div class="video-tabs" style="margin-top:1.75rem;" role="tablist" aria-label="Vidéos d'entraînement">
+            <button type="button" class="video-tab is-active" data-video-src="assets/training-video-1.mp4" data-video-poster="assets/charly-villa-hero.jpg" data-i18n="vidTab1">Round 01 · Intensité</button>
+            <button type="button" class="video-tab" data-video-src="assets/training-video-2.mp4" data-video-poster="assets/ring-sparring.jpg" data-i18n="vidTab2">Round 02 · Technique</button>
+          </div>
+          <div style="margin-top:1.75rem;display:flex;gap:1rem;flex-wrap:wrap;">
+            <a href="adultes.html" class="btn-line" data-i18n="vidCta1">Voir toutes les vidéos &amp; photos</a>
+            <a href="booking.html" class="btn-solid" data-i18n="vidCta2">Book Now</a>
+          </div>
+        </div>
+
+        <div class="video-stage reveal">
+          <div class="video-frame">
+            <video id="hero-video" class="photo-bw" autoplay muted loop playsinline controls preload="metadata" poster="assets/charly-villa-hero.jpg">
+              <source src="assets/training-video-1.mp4" type="video/mp4">
+            </video>
+            <div class="video-bar">
+              <span data-i18n="vidLabel">Séance privée à Marrakech</span>
+              <button type="button" id="video-sound-btn" class="video-mute-btn" data-i18n="vidUnmute">Activer le son</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Preview -->
+    <section class="band band-dark">
+      <div class="frame">
+        <div class="split-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="priceEyebrow">TARIFS &amp; FORMULES</p>
+            <h2 data-i18n="priceTitle">Coaching <em>privé</em></h2>
+          </div>
+          <p class="lead" data-i18n="priceLead">Des formules claires pour un suivi individuel à Marrakech. Réservation directe sur WhatsApp.</p>
+        </div>
+
+        <div class="rate-grid">
+          <article class="rate-card reveal" data-tilt>
+            <p class="rate-kicker" data-i18n="p1Tag">À LA SÉANCE</p>
+            <h3 data-i18n="p1Title">Coaching Privé Classique</h3>
+            <div class="rate-price">350 <span>DH</span></div>
+            <p class="rate-meta" data-i18n="p1Unit">1 heure de coaching individuel</p>
+            <ul class="rate-perks">
+              <li data-i18n="p1Perk1">Bilan &amp; échauffement technique</li>
+              <li data-i18n="p1Perk2">En salle ou en villa à Marrakech</li>
+              <li data-i18n="p1Perk3">Gants et matériel fournis</li>
+            </ul>
+            <a href="booking.html?pack=1#reserver" class="btn-line btn-full" data-i18n="chooseBtn">Sélectionner</a>
+          </article>
+
+          <article class="rate-card rate-featured reveal" data-tilt>
+            <p class="rate-kicker" data-i18n="p2Tag">PROGRESSION · POPULAIRE</p>
+            <h3 data-i18n="p2Title">Pack 10 Séances Privées</h3>
+            <div class="rate-price">3 000 <span>DH</span></div>
+            <p class="rate-meta" data-i18n="p2Unit">Soit 300 DH / séance · Économie 500 DH</p>
+            <ul class="rate-perks">
+              <li data-i18n="p2Perk1">Suivi progression technique &amp; cardio</li>
+              <li data-i18n="p2Perk2">Créneaux flexibles 7j/7</li>
+              <li data-i18n="p2Perk3">Idéal transformation ou séjour villa</li>
+            </ul>
+            <a href="booking.html?pack=10#reserver" class="btn-solid btn-full" data-i18n="chooseBtn">Sélectionner</a>
+          </article>
+
+          <article class="rate-card reveal" data-tilt>
+            <p class="rate-kicker" data-i18n="p3Tag">TRANSFORMATION</p>
+            <h3 data-i18n="p3Title">Pack 20 Séances Privées</h3>
+            <div class="rate-price">4 000 <span>DH</span></div>
+            <p class="rate-meta" data-i18n="p3Unit">Soit 200 DH / séance · Meilleur tarif</p>
+            <ul class="rate-perks">
+              <li data-i18n="p3Perk1">Programme complet boxe &amp; physique</li>
+              <li data-i18n="p3Perk2">Suivi perte de poids ou prise de masse</li>
+              <li data-i18n="p3Perk3">Tarif le plus avantageux (-43%)</li>
+            </ul>
+            <a href="booking.html?pack=20#reserver" class="btn-line btn-full" data-i18n="chooseBtn">Sélectionner</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials (Verified Google Reviews) -->
+    <section id="reviews" class="band band-obsidian">
+      <div class="frame">
+        <div class="split-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="revEyebrow">AVIS GOOGLE</p>
+            <h2 data-i18n="revTitle">Ils s’entraînent <em>avec Charly</em></h2>
+            <div class="google-pill"><span>★★★★★</span> <strong data-i18n="revBadge">Avis Google · Marrakech</strong></div>
+          </div>
+          <p class="lead" data-i18n="revLead">Résidents à Marrakech, visiteurs en villa, débutants et sportifs confirmés partagent leurs résultats avec Charly Mathieu.</p>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 sur 5">★★★★★</div>
+            <blockquote data-i18n="rv1Quote">« Le meilleur coach de boxe anglaise à Marrakech et partout au Maroc. J’ai passé un mois avec lui et ma perte de poids aujourd’hui est incroyable. Charly est la seule solution pour retrouver la forme — allez-y les yeux fermés. »</blockquote>
+            <div class="review-meta">
+              <strong>Blessing Joy</strong>
+              <span data-i18n="rv1Role">Transformation &amp; Perte de poids · Avis Google</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 sur 5">★★★★★</div>
+            <blockquote data-i18n="rv2Quote">« J’ai redécouvert l’amour de la boxe grâce à Charly ! Coach personnel incroyable, je me suis senti comme un boxeur pro. Si vous voulez retrouver une forme de guerrier, Charly est le coach parfait ! »</blockquote>
+            <div class="review-meta">
+              <strong>Romain Llebot</strong>
+              <span data-i18n="rv2Role">Boxe &amp; Préparation physique · Avis Google</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 sur 5">★★★★★</div>
+            <blockquote data-i18n="rv3Quote">« Merci beaucoup Charly pour tes entraînements !!! Tu as su t’adapter parfaitement à mes besoins et à ma grossesse pendant nos cours particuliers : un énorme merci pour ça et pour ta passion !!! »</blockquote>
+            <div class="review-meta">
+              <strong>Perrine Lucchini</strong>
+              <span data-i18n="rv3Role">Coaching privé adapté · Avis Google</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 sur 5">★★★★★</div>
+            <blockquote data-i18n="rv4Quote">« Coach de boxe fantastique ! Si vous voulez progresser et travailler les détails, c’est lui qu’il vous faut. Je le recommande aussi aux débutants, il n’a que d’excellents conseils à donner !! »</blockquote>
+            <div class="review-meta">
+              <strong>Noah Oppikofer</strong>
+              <span data-i18n="rv4Role">Technique &amp; Débutants · Avis Google</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 sur 5">★★★★★</div>
+            <blockquote data-i18n="rv5Quote">« Coach au top, très à l’écoute, pédagogue et motivant. Il sait corriger avec patience et créer une excellente ambiance d’entraînement. »</blockquote>
+            <div class="review-meta">
+              <strong>Hanae Channab</strong>
+              <span data-i18n="rv5Role">Coaching Boxe &amp; Fitness · Avis Google</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 sur 5">★★★★★</div>
+            <blockquote data-i18n="rv6Quote">« Excellente séance avec coach Charly ! Si vous êtes en vacances à Marrakech, il faut absolument le faire au moins une fois durant votre séjour. Très accueillant et très professionnel ! »</blockquote>
+            <div class="review-meta">
+              <strong>Nyt0</strong>
+              <span data-i18n="rv6Role">Séance séjour à Marrakech · Avis Google</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Q&A / FAQ -->
+    <section id="faq" class="band band-dark">
+      <div class="frame faq-layout">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="faqEyebrow">Q&amp;A · QUESTIONS FRÉQUENTES</p>
+          <h2 class="booking-h2" data-i18n="faqTitle">Tout savoir <em>avant le 1er round</em></h2>
+          <p class="lead" style="margin-top:1rem;" data-i18n="faqLead">Matériel, déplacements en villa, niveau requis et fonctionnement de l’académie enfants.</p>
+          <div class="faq-aside-box">
+            <p data-i18n="faqAside">Une question spécifique sur vos horaires, une villa hors centre ou un coaching en duo ?</p>
+            <a href="https://wa.me/212622733376" target="_blank" rel="noopener noreferrer" class="btn-solid btn-full" data-i18n="faqBtn">Poser la question sur WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary data-i18n="fq1Q">Faut-il déjà savoir boxer ou avoir son propre matériel ?</summary>
+            <div class="faq-body" data-i18n="fq1A">Pas du tout. Tous les niveaux sont bienvenus, du grand débutant au boxeur confirmé. Pour les séances en villa ou à domicile, Charly apporte gants, bandes, pattes d’ours, corde et matériel de renforcement.</div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="fq2Q">Où se déroulent les séances à Marrakech ?</summary>
+            <div class="faq-body" data-i18n="fq2A">Vous pouvez vous entraîner en salle de boxe équipée avec ring et sacs lourds, ou directement chez vous / en villa privée ou hôtel (Palmeraie, Guéliz, Hivernage, Amelkis, Route de l’Ourika).</div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="fq3Q">À partir de quel âge les enfants peuvent-ils commencer ?</summary>
+            <div class="faq-body" data-i18n="fq3A">L’Académie Enfants accueille les jeunes de 6 à 17 ans. L’enseignement est 100% éducatif et sécurisé, sans coups appuyés, axé sur la coordination, le respect et la confiance en soi.</div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="fq4Q">Comment se déroule la première séance ?</summary>
+            <div class="faq-body" data-i18n="fq4A">Nous faisons un bilan rapide de vos objectifs (perte de poids, prise de masse, boxe ou forme générale), puis place à la technique fondamentale et à un travail cardio/renforcement dosé à votre niveau.</div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="fq5Q">Proposez-vous des séances en duo ou petit groupe en villa ?</summary>
+            <div class="faq-body" data-i18n="fq5A">Oui ! Couples, amis, familles ou groupes en séjour à Marrakech peuvent réserver des séances privées en villa. Demandez un tarif groupe directement via le formulaire ou sur WhatsApp.</div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="fq6Q">Comment réserver et comment fonctionnent les packs 10 / 20 séances ?</summary>
+            <div class="faq-body" data-i18n="fq6A">Sélectionnez votre objectif et votre pack sur la page Réserver : votre message s’ouvre prêt à envoyer sur WhatsApp pour fixer le créneau. Les packs réduisent le tarif jusqu’à 200 DH la séance et restent flexibles selon votre agenda.</div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="fq7Q">En quelles langues se déroule le coaching ?</summary>
+            <div class="faq-body" data-i18n="fq7A">Les séances sont assurées en français et en anglais, idéal pour les résidents comme pour les visiteurs internationaux à Marrakech.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="cta-band">
+      <div class="frame reveal">
+        <p class="eyebrow" data-i18n="ctaEyebrow">PRÊT POUR LE ROUND 01 ?</p>
+        <h2 data-i18n="ctaTitle">Réservez votre séance <em>aujourd’hui</em></h2>
+        <p class="lead" data-i18n="ctaLead">Coaching privé dès 350 DH — en salle ou directement dans votre villa à Marrakech.</p>
+        <div class="hero-actions" style="justify-content:center;margin-bottom:0;">
+          <a href="booking.html" class="btn-solid" data-i18n="ctaBtn1">Book Now · Choisir mon pack</a>
+          <a href="https://wa.me/212622733376" target="_blank" rel="noopener noreferrer" class="btn-line" data-i18n="ctaBtn2">WhatsApp Direct</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="frame">
+      <div class="foot-grid">
+        <div>
+          <div class="wordmark">
+            <img src="assets/charly-logo-badge.jpg" alt="Charly Boxing" class="wordmark-badge">
+            <div>
+              <strong>CHARLY BOXING</strong>
+              <small>MARRAKECH</small>
+            </div>
+          </div>
+          <p class="foot-desc" data-i18n="footDesc">Coaching privé de boxe anglaise, renforcement musculaire et préparation physique à Marrakech — en salle ou en villa privée.</p>
+        </div>
+        <div class="foot-col">
+          <h4 data-i18n="footNavTitle">Navigation</h4>
+          <nav class="foot-nav" aria-label="Footer">
+            <a href="index.html" data-i18n="navHome">Accueil</a>
+            <a href="adultes.html" data-i18n="navAdults">Adultes</a>
+            <a href="enfants.html" data-i18n="navKids">Enfants</a>
+            <a href="booking.html" data-i18n="navBooking">Tarifs &amp; Réserver</a>
+            <a href="#faq" data-i18n="navFaq">Q&amp;A</a>
+          </nav>
+        </div>
+        <div class="foot-col">
+          <h4 data-i18n="footContactTitle">Marrakech &amp; Contact</h4>
+          <div class="foot-contact">
+            <a href="https://wa.me/212622733376" target="_blank" rel="noopener noreferrer">+212 622-733376 (WhatsApp)</a>
+            <span data-i18n="footZones">Palmeraie · Guéliz · Hivernage · Amelkis · Ourika</span>
+            <span data-i18n="footHours">7j/7 · 07h00 – 21h00</span>
+          </div>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <p>© <span id="year"></span> Charly Mathieu · Charly Boxing Marrakech</p>
+        <p data-i18n="footLangNote">Coaching FR / EN</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Action Dock -->
+  <div class="mobile-dock" id="mobile-dock" aria-label="Actions rapides">
+    <a href="https://wa.me/212622733376" target="_blank" rel="noopener noreferrer" class="mobile-dock-wa">WhatsApp</a>
+    <a href="booking.html" class="mobile-dock-book" data-i18n="dockBook">Book Now · 350 DH</a>
+  </div>
+
+  <script defer src="app.js"></script>
+</body>
+</html>

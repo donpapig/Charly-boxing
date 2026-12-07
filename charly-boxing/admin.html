@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0b">
+  <meta name="robots" content="noindex,nofollow">
+  <title>CRM Desk — Charly Boxing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .crm-wrap { padding: 3.5rem 0 5rem; min-height: 75vh; }
+    .crm-login { max-width: 420px; margin: 3rem auto; padding: 2.25rem; border: 1px solid var(--line-light); background: rgba(15,15,18,0.85); }
+    .crm-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1rem; margin-bottom: 2rem; border-bottom: 1px solid var(--line-light); padding-bottom: 1.25rem; }
+    .crm-table-wrap { overflow-x: auto; border: 1px solid var(--line-light); background: rgba(15,15,18,0.82); }
+    .crm-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left; }
+    .crm-table th, .crm-table td { padding: 0.9rem 1rem; border-bottom: 1px solid var(--line-light); vertical-align: middle; }
+    .crm-table th { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted-light); font-weight: 500; }
+    .crm-select { background: #0a0a0b; color: var(--ivory); border: 1px solid var(--line-light); padding: 0.4rem 0.6rem; font: inherit; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="page-atmosphere" aria-hidden="true"></div>
+
+  <header class="mast">
+    <div class="frame mast-row">
+      <a href="index.html" class="wordmark">
+        <strong>CHARLY BOXING</strong>
+        <small>MARRAKECH</small>
+      </a>
+      <div class="mast-right">
+        <a href="index.html" class="nav-reserve">Site Public</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="frame crm-wrap">
+    <section id="crm-login" class="crm-login" hidden>
+      <p class="eyebrow">PRIVATE DESK</p>
+      <h1 style="font-family:var(--serif);font-weight:400;font-size:2.4rem;margin:0 0 0.5rem;">Charly <em>CRM</em></h1>
+      <p style="color:var(--muted-light);font-size:0.9rem;margin-bottom:1.5rem;">Connectez-vous avec votre mot de passe <code>ADMIN_PASSWORD</code>.</p>
+      <form id="crm-login-form" class="ed-form ed-form-dark" style="padding:0;border:0;background:transparent;">
+        <div class="ed-field">
+          <label for="crm-password">Mot de passe</label>
+          <input id="crm-password" type="password" required>
+        </div>
+        <p id="crm-error" style="color:#f87171;font-size:0.85rem;margin:0;" hidden>Mot de passe incorrect.</p>
+        <button type="submit" class="btn-solid btn-full">Entrer</button>
+      </form>
+    </section>
+
+    <section id="crm-desk" hidden>
+      <div class="crm-bar">
+        <div>
+          <p class="eyebrow">LEADS WHATSAPP</p>
+          <h1 style="font-family:var(--serif);font-weight:400;font-size:2.6rem;margin:0;">Demandes <em>clients</em></h1>
+          <p id="crm-storage" style="color:var(--muted-light);font-size:0.85rem;margin:0.35rem 0 0;"></p>
+        </div>
+        <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
+          <button type="button" id="crm-refresh" class="btn-line">Actualiser</button>
+          <button type="button" id="crm-logout" class="btn-solid">Déconnexion</button>
+        </div>
+      </div>
+
+      <div class="crm-table-wrap">
+        <table class="crm-table">
+          <thead>
+            <tr>
+              <th>Client</th>
+              <th>Objectif</th>
+              <th>Formule</th>
+              <th>Lieu</th>
+              <th>Note</th>
+              <th>Statut</th>
+            </tr>
+          </thead>
+          <tbody id="crm-tbody">
+            <tr><td colspan="6" style="text-align:center;padding:2rem;color:var(--muted-light);">Chargement...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script defer src="admin.js"></script>
+</body>
+</html>

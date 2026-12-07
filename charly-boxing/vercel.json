@@ -1,0 +1,10 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index" },
+    { "source": "/admin", "destination": "/admin.html" },
+    { "source": "/adultes", "destination": "/adultes.html" },
+    { "source": "/enfants", "destination": "/enfants.html" },
+    { "source": "/booking", "destination": "/booking.html" }
+  ]
+}

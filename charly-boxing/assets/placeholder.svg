@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#0d0d11"/>
+  <rect x="0.5" y="0.5" width="799" height="599" fill="none" stroke="rgba(255,255,255,0.12)"/>
+  <text x="400" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#ef233c" letter-spacing="2">CHARLY BOXING</text>
+  <text x="400" y="325" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#a1a1aa" letter-spacing="1">PHOTO À VENIR</text>
+</svg>
