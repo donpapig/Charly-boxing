@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin
 
-Sitemap: https://charlyboxing.com/sitemap.xml
+Sitemap: https://charly-boxing-charly-boxing.vercel.app/sitemap.xml
