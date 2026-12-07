@@ -7,6 +7,6 @@
     "start": "python3 dev-server.py 3000"
   },
   "engines": {
-    "node": ">=18"
+    "node": "22.x"
   }
 }
