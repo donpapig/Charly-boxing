@@ -15,19 +15,24 @@ function supabaseAdminConfigured() {
 }
 
 async function supabaseFetch(method, path, payload, admin = false) {
-  const base = getEnv('SUPABASE_URL').replace(/\/+$/, '');
-  const key = admin
-    ? getEnv('SUPABASE_SERVICE_ROLE_KEY')
-    : (getEnv('SUPABASE_SERVICE_ROLE_KEY') || getEnv('SUPABASE_PUBLISHABLE_KEY') || getEnv('SUPABASE_ANON_KEY'));
+  const base = getEnv('SUPABASE_URL').replace(/\\/+$/, '');
+  const serviceKey = getEnv('SUPABASE_SERVICE_ROLE_KEY');
+  const anonKey = getEnv('SUPABASE_ANON_KEY');
+  const publishableKey = getEnv('SUPABASE_PUBLISHABLE_KEY');
+  const key = admin ? serviceKey : (anonKey || publishableKey || serviceKey);
+  const bearer = admin ? serviceKey : (anonKey || serviceKey);
   if (!base || !key) throw new Error('Supabase is not configured for this operation');
-  const res = await fetch(`${base}/rest/v1/${path.replace(/^\/+/, '')}`, {
+  const headers = {
+    apikey: key,
+    'Content-Type': 'application/json',
+    Prefer: 'return=representation',
+  };
+  // New sb_publishable keys are API keys, not JWTs; omit Authorization so PostgREST
+  // applies its default anon role. Legacy anon/service-role JWTs are valid bearer tokens.
+  if (bearer) headers.Authorization = `Bearer ${bearer}`;
+  const res = await fetch(`${base}/rest/v1/${path.replace(/^\\/+/, '')}`, {
     method,
-    headers: {
-      apikey: key,
-      Authorization: `Bearer ${key}`,
-      'Content-Type': 'application/json',
-      Prefer: 'return=representation',
-    },
+    headers,
     body: payload !== undefined ? JSON.stringify(payload) : undefined,
   });
   const text = await res.text();
