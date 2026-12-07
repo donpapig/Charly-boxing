@@ -15,7 +15,7 @@ function supabaseAdminConfigured() {
 }
 
 async function supabaseFetch(method, path, payload, admin = false) {
-  const base = getEnv('SUPABASE_URL').replace(/\\/+$/, '');
+  const base = getEnv('SUPABASE_URL').replace(/\/+$/, '');
   const serviceKey = getEnv('SUPABASE_SERVICE_ROLE_KEY');
   const anonKey = getEnv('SUPABASE_ANON_KEY');
   const publishableKey = getEnv('SUPABASE_PUBLISHABLE_KEY');
@@ -27,10 +27,10 @@ async function supabaseFetch(method, path, payload, admin = false) {
     'Content-Type': 'application/json',
     Prefer: 'return=representation',
   };
-  // New sb_publishable keys are API keys, not JWTs; omit Authorization so PostgREST
-  // applies its default anon role. Legacy anon/service-role JWTs are valid bearer tokens.
+  // Publishable API keys are not JWTs; omit Authorization for them so PostgREST
+  // applies its default anon role. Legacy anon/service-role JWTs remain valid bearers.
   if (bearer) headers.Authorization = `Bearer ${bearer}`;
-  const res = await fetch(`${base}/rest/v1/${path.replace(/^\\/+/, '')}`, {
+  const res = await fetch(`${base}/rest/v1/${path.replace(/^\/+/, '')}`, {
     method,
     headers,
     body: payload !== undefined ? JSON.stringify(payload) : undefined,
