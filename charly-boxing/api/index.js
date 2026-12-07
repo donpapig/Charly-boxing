@@ -6,7 +6,7 @@ function getEnv(key) {
 
 function supabaseConfigured() {
   return getEnv('SUPABASE_URL').startsWith('https://') &&
-    Boolean(getEnv('SUPABASE_SERVICE_ROLE_KEY') || getEnv('SUPABASE_PUBLISHABLE_KEY'));
+    Boolean(getEnv('SUPABASE_SERVICE_ROLE_KEY') || getEnv('SUPABASE_PUBLISHABLE_KEY') || getEnv('SUPABASE_ANON_KEY'));
 }
 
 function supabaseAdminConfigured() {
@@ -18,7 +18,7 @@ async function supabaseFetch(method, path, payload, admin = false) {
   const base = getEnv('SUPABASE_URL').replace(/\/+$/, '');
   const key = admin
     ? getEnv('SUPABASE_SERVICE_ROLE_KEY')
-    : (getEnv('SUPABASE_SERVICE_ROLE_KEY') || getEnv('SUPABASE_PUBLISHABLE_KEY'));
+    : (getEnv('SUPABASE_SERVICE_ROLE_KEY') || getEnv('SUPABASE_PUBLISHABLE_KEY') || getEnv('SUPABASE_ANON_KEY'));
   if (!base || !key) throw new Error('Supabase is not configured for this operation');
   const res = await fetch(`${base}/rest/v1/${path.replace(/^\/+/, '')}`, {
     method,
