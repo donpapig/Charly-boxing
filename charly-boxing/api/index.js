@@ -59,11 +59,10 @@ function verifySession(token) {
 
 function isAdmin(req) {
   const cookie = req.headers.cookie || '';
-  const match = cookie.match(/(?:^|;\\s*)cb_admin=([^;]+)/);
-  if (!match) return false;
-  try { return verifySession(decodeURIComponent(match[1])); } catch { return false; }
+  const entry = cookie.split(';').map(part => part.trim()).find(part => part.startsWith('cb_admin='));
+  if (!entry) return false;
+  try { return verifySession(decodeURIComponent(entry.slice('cb_admin='.length))); } catch { return false; }
 }
-
 module.exports = async (req, res) => {
   const url = new URL(req.url, `https://${req.headers.host || 'localhost'}`);
   const path = url.pathname;
