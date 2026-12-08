@@ -320,13 +320,14 @@
       pk3: '20 Séances — 4 000 DH',
       l1: 'En salle',
       l2: 'À domicile',
+      waChoose: 'Choisir le numéro WhatsApp',
       waReady: 'Votre message est prêt.',
       waOpenLink: 'Ouvrir WhatsApp maintenant →',
       footDesc: 'Coaching privé de boxe anglaise, renforcement musculaire et préparation physique à Marrakech — en salle ou à domicile.',
       footNavTitle: 'Navigation',
       footContactTitle: 'Marrakech & Contact',
       footZones: 'Palmeraie · Guéliz · Hivernage · Amelkis · Ourika',
-      footHours: '7j/7 · 07h00 – 21h00',
+      footHours: '7j/7 · 07h00 – 23h30',
       footLangNote: 'Coaching FR / EN',
       dockBook: 'Book Now · 350 DH',
       dockBookKids: 'Inscrire · 350 DH',
@@ -555,13 +556,14 @@
       pk3: '20 Sessions — 4 000 DH',
       l1: 'In Gym',
       l2: 'Home / Hotel',
+      waChoose: 'Choose the WhatsApp number',
       waReady: 'Your message is ready.',
       waOpenLink: 'Open WhatsApp now →',
       footDesc: 'Private boxing, strength conditioning, and personal fitness coaching in Marrakech — at the gym or your home.',
       footNavTitle: 'Navigation',
       footContactTitle: 'Marrakech & Contact',
       footZones: 'Palmeraie · Guéliz · Hivernage · Amelkis · Ourika',
-      footHours: '7 days/week · 07:00 – 21:00',
+      footHours: '7 days/week · 07:00 – 23:30',
       footLangNote: 'Coaching FR / EN',
       dockBook: 'Book Now · 350 DH',
       dockBookKids: 'Enroll · 350 DH',
@@ -734,7 +736,9 @@
             note ? `• Note: ${note}` : '',
           ];
 
-      const waUrl = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(lines.filter(Boolean).join('\n'))}`;
+      const selectedNumber = document.getElementById('client-wa-number')?.value;
+      const recipient = selectedNumber === '212720098423' ? selectedNumber : WA_NUMBER;
+      const waUrl = `https://wa.me/${recipient}?text=${encodeURIComponent(lines.filter(Boolean).join('\n'))}`;
 
       // Save lead to CRM database silently without blocking WhatsApp on mobile
       try {

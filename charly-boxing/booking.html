@@ -48,6 +48,7 @@
         <div class="nav-mobile-extra">
           <a href="#reserver" class="btn-solid btn-full" data-i18n="navReserve">Book Now</a>
           <a href="https://wa.me/212622733376" target="_blank" rel="noopener noreferrer" class="nav-mobile-wa">WhatsApp · +212 622-733376</a>
+          <a href="https://wa.me/212720098423" target="_blank" rel="noopener noreferrer" class="nav-mobile-wa">WhatsApp · +212 720-098423</a>
         </div>
       </nav>
 
@@ -128,7 +129,8 @@
           <p class="lead" data-i18n="bookDesc">Sélectionnez vos préférences ci-contre. Votre message s’ouvre directement dans WhatsApp avec Charly Mathieu.</p>
           <div class="contact-direct">
             <a href="https://wa.me/212622733376" target="_blank" rel="noopener noreferrer">+212 622-733376</a>
-            <span>Marrakech, Maroc · 7j/7</span>
+            <a href="https://wa.me/212720098423" target="_blank" rel="noopener noreferrer">+212 720-098423</a>
+            <span data-i18n="footHours">7j/7 · 07h00 – 23h30</span>
           </div>
           <div class="zone-chips" aria-label="Zones desservies">
             <span>Palmeraie</span>
@@ -179,6 +181,14 @@
           <div class="ed-field">
             <label for="client-note" data-i18n="fNote">Message (optionnel)</label>
             <textarea id="client-note" rows="3" placeholder="Disponibilités, quartier / adresse, duo..."></textarea>
+          </div>
+          <div class="ed-field">
+            <label data-i18n="waChoose">Choisir le numéro WhatsApp</label>
+            <input type="hidden" id="client-wa-number" value="212622733376">
+            <div class="choice-group" data-target="client-wa-number">
+              <button type="button" class="choice-btn is-selected" data-value="212622733376">+212 622-733376</button>
+              <button type="button" class="choice-btn" data-value="212720098423">+212 720-098423</button>
+            </div>
           </div>
           <button type="submit" class="btn-solid btn-full" data-i18n="fSubmit">Envoyer sur WhatsApp</button>
           <div id="wa-confirm" class="wa-confirm" hidden>
@@ -246,8 +256,9 @@
           <h4 data-i18n="footContactTitle">Marrakech &amp; Contact</h4>
           <div class="foot-contact">
             <a href="https://wa.me/212622733376" target="_blank" rel="noopener noreferrer">+212 622-733376 (WhatsApp)</a>
+            <a href="https://wa.me/212720098423" target="_blank" rel="noopener noreferrer">+212 720-098423 (WhatsApp)</a>
             <span data-i18n="footZones">Palmeraie · Guéliz · Hivernage · Amelkis · Ourika</span>
-            <span data-i18n="footHours">7j/7 · 07h00 – 21h00</span>
+            <span data-i18n="footHours">7j/7 · 07h00 – 23h30</span>
           </div>
         </div>
       </div>
