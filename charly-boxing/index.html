@@ -109,7 +109,7 @@
       #welcome-intro .intro-rule { margin-block: .5rem; }
     }
     @media (prefers-reduced-motion: reduce) {
-      #welcome-intro { display: none !important; }
+      #welcome-intro .intro-3d-stage, #welcome-intro .intro-rule span { animation: none !important; }
     }
   </style>
 </head>
@@ -139,15 +139,11 @@
       var intro = document.getElementById('welcome-intro');
       var enter = document.getElementById('welcome-enter');
       if (!intro || !enter) return;
-      var seen = false;
-      try { seen = sessionStorage.getItem('cb_intro_seen') === '1'; } catch (e) {}
-      if (seen || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
       var closed = false;
       function closeIntro() {
         if (closed) return;
         closed = true;
         intro.hidden = true;
-        try { sessionStorage.setItem('cb_intro_seen', '1'); } catch (e) {}
       }
       enter.addEventListener('click', closeIntro);
       document.addEventListener('keydown', function (event) {
