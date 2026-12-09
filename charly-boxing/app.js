@@ -660,18 +660,14 @@
       b.classList.toggle('is-selected', b.dataset.value === 'Coaching Enfants');
     });
   }
-  const packMap = {
-    '1': 'Coaching privé classique (1h) — 350 DH',
-    '10': 'Pack 10 séances privées — 3 000 DH',
-    '20': 'Pack 20 séances privées — 5 000 DH',
-  };
-  const packParam = params.get('pack');
-  if (packParam && packMap[packParam]) {
+  // Read the package value from the booking option so links and manual selection agree.
+  const packKey = { '1': 'pk1', '10': 'pk2', '20': 'pk3' }[params.get('pack')];
+  const packOptions = [...document.querySelectorAll('.choice-group[data-target="client-pack"] .choice-btn')];
+  const packOption = packKey && packOptions.find((btn) => btn.dataset.i18n === packKey);
+  if (packOption) {
     const packInput = document.getElementById('client-pack');
-    if (packInput) packInput.value = packMap[packParam];
-    document.querySelectorAll('.choice-group[data-target="client-pack"] .choice-btn').forEach((b) => {
-      b.classList.toggle('is-selected', b.dataset.value === packMap[packParam]);
-    });
+    if (packInput) packInput.value = packOption.dataset.value;
+    packOptions.forEach((btn) => btn.classList.toggle('is-selected', btn === packOption));
   }
 
   document.querySelectorAll('.select-pack').forEach((btn) => {
